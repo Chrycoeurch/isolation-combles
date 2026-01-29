@@ -1,0 +1,23 @@
+<div class="form-container">
+    <form class="step-form" data-next-step="3">
+        <h2>Quel type de matériel d'isolation souhaitez-vous utiliser ?</h2>
+        
+        <div class="cards-container">
+            <% Object.entries(materiaux).forEach(([key, materiau]) => { %>
+                <label class="card">
+                    <input type="radio" name="materiau" value="<%= key %>" required>
+                    <div class="card-content">
+                        <div class="price"><%= materiau.prix %>€/m²</div>
+                        <div class="icon">🏠</div>
+                        <h3><%= materiau.nom %></h3>
+                    </div>
+                </label>
+            <% }); %>
+        </div>
+
+        <div class="btn-container">
+            <button type="button" class="btn-back" data-prev-step="1">← Retour</button>
+            <button type="submit" class="btn-next">Suivant →</button>
+        </div>
+    </form>
+</div>

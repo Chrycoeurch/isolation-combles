@@ -1,0 +1,42 @@
+<div class="form-container">
+    <form class="step-form" data-next-step="4">
+        <input type="hidden" name="materiau" value="<%= materiau %>">
+        
+        <div class="question-block">
+            <h2>Quelle est la surface à isoler (en m²) ?</h2>
+            <div class="input-group">
+                <input type="number" name="surface" required min="1" step="1">
+                <span class="unit">m²</span>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <h2>Souhaitez-vous inclure la pose dans votre projet ?</h2>
+            <div class="cards-container">
+                <label class="card">
+                    <input type="radio" name="pose" value="oui" required>
+                    <div class="card-content">
+                        <div class="icon">👷</div>
+                        <h3>Oui, je suis intéressé</h3>
+                        <p>Prix de la pose : <%= PRIX_POSE %>€/m²</p>
+                    </div>
+                </label>
+                <label class="card">
+                    <input type="radio" name="pose" value="non">
+                    <div class="card-content">
+                        <div class="icon">🔧</div>
+                        <h3>Non merci</h3>
+                        <p>Je m'occupe de la pose</p>
+                    </div>
+                </label>
+            </div>
+        </div>
+
+        <div class="btn-container">
+            <button type="button" class="btn-back" data-prev-step="2">← Retour</button>
+            <button type="submit" class="btn-calculate">
+                <span class="icon">📊</span> Calculer mon projet
+            </button>
+        </div>
+    </form>
+</div>

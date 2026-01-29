@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculateur d'isolation des combles</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="app">
+            <!-- Step 1 -->
+            <div class="step" data-step="1">
+                <header>
+                    <h1>Estimez le coût de vôtre isolation des combles en quelques minutes</h1>
+                    <div class="progress-container">
+                        <div class="progress-info">
+                            <span>Étape 0 sur 3</span>
+                            <span>0% complété</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="form-container">
+                    <form class="step-form" data-step="1">
+                        <div class="question-block">
+                            <h2>Quel type d'habitation possédez-vous ?</h2>
+                            <div class="cards-container">
+                                <label class="card">
+                                    <input type="radio" name="habitation" value="maison" required>
+                                    <div class="card-content">
+                                        <div class="icon">🏠</div>
+                                        <h3>Maison individuelle</h3>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="habitation" value="appartement">
+                                    <div class="card-content">
+                                        <div class="icon">🏢</div>
+                                        <h3>Appartement/Hôtel</h3>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="habitation" value="autre">
+                                    <div class="card-content">
+                                        <div class="icon">🏗️</div>
+                                        <h3>Autre</h3>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="question-block">
+                            <h2>Quelle méthode d'isolation souhaitez-vous utiliser ?</h2>
+                            <div class="cards-container">
+                                <label class="card">
+                                    <input type="radio" name="methode" value="combles-perdus" required>
+                                    <div class="card-content">
+                                        <div class="icon">🏚️</div>
+                                        <h3>Isolation des combles perdus</h3>
+                                        <p>Non aménagés</p>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="methode" value="combles-amenages">
+                                    <div class="card-content">
+                                        <div class="icon">🏡</div>
+                                        <h3>Isolation des combles aménagés</h3>
+                                        <p>Habitables</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="btn-container">
+                            <button type="submit" class="btn-next">Suivant →</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step" data-step="2" style="display: none;">
+                <header>
+                    <h1>Choix du matériel</h1>
+                    <div class="progress-container">
+                        <div class="progress-info">
+                            <span>Étape 1 sur 3</span>
+                            <span>33% complété</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 33%"></div>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="form-container">
+                    <form class="step-form" data-step="2">
+                        <h2>Quel type de matériel d'isolation souhaitez-vous utiliser ?</h2>
+                        
+                        <div class="cards-container">
+                            <label class="card">
+                                <input type="radio" name="materiau" value="laine-de-verre" required>
+                                <div class="card-content">
+                                    <div class="price">18€/m²</div>
+                                    <div class="icon">🏠</div>
+                                    <h3>Laine de verre</h3>
+                                </div>
+                            </label>
+                            <label class="card">
+                                <input type="radio" name="materiau" value="laine-de-roche">
+                                <div class="card-content">
+                                    <div class="price">26€/m²</div>
+                                    <div class="icon">🏠</div>
+                                    <h3>Laine de roche</h3>
+                                </div>
+                            </label>
+                            <label class="card">
+                                <input type="radio" name="materiau" value="plume-laine-mouton">
+                                <div class="card-content">
+                                    <div class="price">27€/m²</div>
+                                    <div class="icon">🏠</div>
+                                    <h3>Plume - Laine de mouton</h3>
+                                </div>
+                            </label>
+                            <label class="card">
+                                <input type="radio" name="materiau" value="lin-chanvre">
+                                <div class="card-content">
+                                    <div class="price">34€/m²</div>
+                                    <div class="icon">🏠</div>
+                                    <h3>Lin - Chanvre</h3>
+                                </div>
+                            </label>
+                            <label class="card">
+                                <input type="radio" name="materiau" value="fibre-de-bois">
+                                <div class="card-content">
+                                    <div class="price">38€/m²</div>
+                                    <div class="icon">🏠</div>
+                                    <h3>Fibre de bois</h3>
+                                </div>
+                            </label>
+                            <label class="card">
+                                <input type="radio" name="materiau" value="polyurethane">
+                                <div class="card-content">
+                                    <div class="price">65€/m²</div>
+                                    <div class="icon">🏠</div>
+                                    <h3>Polyuréthane</h3>
+                                </div>
+                            </label>
+                            <label class="card">
+                                <input type="radio" name="materiau" value="liege">
+                                <div class="card-content">
+                                    <div class="price">85€/m²</div>
+                                    <div class="icon">🏠</div>
+                                    <h3>Liège</h3>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="btn-container">
+                            <button type="button" class="btn-back">← Retour</button>
+                            <button type="submit" class="btn-next">Suivant →</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step" data-step="3" style="display: none;">
+                <header>
+                    <h1>Surface et pose</h1>
+                    <div class="progress-container">
+                        <div class="progress-info">
+                            <span>Étape 2 sur 3</span>
+                            <span>67% complété</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 67%"></div>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="form-container">
+                    <form class="step-form" data-step="3">
+                        <div class="question-block">
+                            <h2>Quelle est la surface à isoler (en m²) ?</h2>
+                            <div class="input-group">
+                                <input type="number" name="surface" required min="1" step="1">
+                                <span class="unit">m²</span>
+                            </div>
+                        </div>
+
+                        <div class="question-block">
+                            <h2>Souhaitez-vous inclure la pose dans votre projet ?</h2>
+                            <div class="cards-container">
+                                <label class="card">
+                                    <input type="radio" name="pose" value="oui" required>
+                                    <div class="card-content">
+                                        <div class="icon">👷</div>
+                                        <h3>Oui, je suis intéressé</h3>
+                                        <p>Prix de la pose : 50€/m²</p>
+                                    </div>
+                                </label>
+                                <label class="card">
+                                    <input type="radio" name="pose" value="non">
+                                    <div class="card-content">
+                                        <div class="icon">🔧</div>
+                                        <h3>Non merci</h3>
+                                        <p>Je m'occupe de la pose</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="btn-container">
+                            <button type="button" class="btn-back">← Retour</button>
+                            <button type="submit" class="btn-calculate">
+                                <span class="icon">📊</span> Calculer mon projet
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Result -->
+            <div class="step" data-step="result" style="display: none;">
+                <header>
+                    <h1>Résultat de votre estimation</h1>
+                    <div class="progress-container">
+                        <div class="progress-info">
+                            <span>Étape 3 sur 3</span>
+                            <span>100% complété</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 100%"></div>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="result-container">
+                    <div class="white-card">
+                        <h2>💡 Estimation du coût de votre isolation</h2>
+                        
+                        <div class="estimates">
+                            <div class="estimate">
+                                <span class="estimate-label">Estimation basse</span>
+                                <span class="estimate-value" id="prix-bas">- €</span>
+                            </div>
+                            <div class="estimate highlight">
+                                <span class="estimate-label">Estimation moyenne</span>
+                                <span class="estimate-value" id="prix-moyen">- €</span>
+                            </div>
+                            <div class="estimate">
+                                <span class="estimate-label">Estimation haute</span>
+                                <span class="estimate-value" id="prix-haut">- €</span>
+                            </div>
+                        </div>
+
+                        <div class="notes">
+                            <p class="note-title">Note importante :</p>
+                            <ul>
+                                <li>La configuration exacte de votre terrain peut influencer le coût final</li>
+                                <li>L'accessibilité du chantier peut nécessiter des ajustements</li>
+                                <li>Une étude de sol peut être nécessaire</li>
+                                <li>Les prix des matériaux peuvent varier selon la période</li>
+                            </ul>
+                        </div>
+
+                        <p class="contact-prompt">Pour obtenir un devis précis adapté à votre situation, contactez nos experts :</p>
+
+                        <button class="btn-primary" onclick="document.getElementById('section-devis').scrollIntoView({behavior: 'smooth', block: 'start'})">Obtenir mon devis personnalisé →</button>
+
+                        <div class="info-alert">
+                            <p>💡 Cette estimation inclut déjà une réduction moyenne de 30% d'aides. Nos experts vous accompagnent dans vos démarches !</p>
+                        </div>
+                    </div>
+
+                    <div class="white-card" id="section-devis">
+                        <h2>🤝 Obtenez votre devis gratuit</h2>
+                        <p class="subtitle">Nos experts certifiés sont à votre disposition pour étudier votre projet en détail :</p>
+
+                        <div class="contact-options">
+                            <div class="contact-option">
+                                <div class="icon">📞</div>
+                                <div>
+                                    <h3>Être rappelé gratuitement</h3>
+                                    <p>Un expert vous contacte sous 24h</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-option">
+                                <div class="icon">📝</div>
+                                <div>
+                                    <h3>Devis en ligne gratuit</h3>
+                                    <p>Recevez votre devis sous 48h</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="trust-points">
+                            <h3>Pourquoi faire confiance à nos experts ?</h3>
+                            <ul>
+                                <li>✓ Étude technique gratuite et sans engagement</li>
+                                <li>✓ Devis détaillé et transparent</li>
+                                <li>✓ Accompagnement pour vos aides financières</li>
+                                <li>✓ Garantie décennale et assurance incluses</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <a href="/" class="btn-back btn-new">← Nouvelle estimation</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Données des matériaux
+        const materiaux = {
+            'laine-de-verre': { nom: 'Laine de verre', prix: 18 },
+            'laine-de-roche': { nom: 'Laine de roche', prix: 26 },
+            'plume-laine-mouton': { nom: 'Plume - Laine de mouton', prix: 27 },
+            'lin-chanvre': { nom: 'Lin - Chanvre', prix: 34 },
+            'fibre-de-bois': { nom: 'Fibre de bois', prix: 38 },
+            'polyurethane': { nom: 'Polyuréthane', prix: 65 },
+            'liege': { nom: 'Liège', prix: 85 }
+        };
+
+        const PRIX_POSE = 50;
+        let formData = {};
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Gestion des cartes sélectionnables
+            const cards = document.querySelectorAll('.card');
+            cards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const radio = this.querySelector('input[type="radio"]');
+                    radio.checked = true;
+                });
+            });
+
+            // Gestion des formulaires
+            document.querySelectorAll('.step-form').forEach(form => {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const currentStep = parseInt(this.dataset.step);
+                    
+                    // Collecter les données du formulaire
+                    const formElements = new FormData(this);
+                    formElements.forEach((value, key) => {
+                        formData[key] = value;
+                    });
+
+                    if (currentStep === 3) {
+                        showResult();
+                    } else {
+                        showStep(currentStep + 1);
+                    }
+                });
+            });
+
+            // Gestion des boutons retour
+            document.querySelectorAll('.btn-back').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const currentStep = parseInt(this.closest('.step').dataset.step);
+                    if (currentStep > 1) {
+                        showStep(currentStep - 1);
+                    }
+                });
+            });
+
+            // Nouvelle estimation
+            document.querySelector('.btn-new').addEventListener('click', function(e) {
+                e.preventDefault();
+                formData = {};
+                window.location.href = '/';
+            });
+        });
+
+        function showStep(step) {
+            document.querySelectorAll('.step').forEach(el => {
+                el.style.display = 'none';
+            });
+            document.querySelector(`.step[data-step="${step}"]`).style.display = 'block';
+        }
+
+        function showResult() {
+            const materiau = materiaux[formData.materiau];
+            const surface = parseInt(formData.surface);
+            const avecPose = formData.pose === 'oui';
+            
+            const prixBase = (materiau.prix + (avecPose ? PRIX_POSE : 0)) * surface;
+            const prixBas = Math.round(prixBase * 0.9);
+            const prixHaut = Math.round(prixBase * 1.1);
+            
+            document.getElementById('prix-bas').textContent = prixBas + ' €';
+            document.getElementById('prix-moyen').textContent = Math.round(prixBase) + ' €';
+            document.getElementById('prix-haut').textContent = prixHaut + ' €';
+            
+            showStep('result');
+        }
+    </script>
+</body>
+</html>

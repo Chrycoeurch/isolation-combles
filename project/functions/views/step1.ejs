@@ -1,0 +1,56 @@
+<div class="form-container">
+    <form class="step-form" data-next-step="2">
+        <div class="question-block">
+            <h2>Quel type d'habitation possédez-vous ?</h2>
+            <div class="cards-container">
+                <label class="card">
+                    <input type="radio" name="habitation" value="maison" required>
+                    <div class="card-content">
+                        <div class="icon">🏠</div>
+                        <h3>Maison individuelle</h3>
+                    </div>
+                </label>
+                <label class="card">
+                    <input type="radio" name="habitation" value="appartement">
+                    <div class="card-content">
+                        <div class="icon">🏢</div>
+                        <h3>Appartement/Hôtel</h3>
+                    </div>
+                </label>
+                <label class="card">
+                    <input type="radio" name="habitation" value="autre">
+                    <div class="card-content">
+                        <div class="icon">🏗️</div>
+                        <h3>Autre</h3>
+                    </div>
+                </label>
+            </div>
+        </div>
+
+        <div class="question-block">
+            <h2>Quelle méthode d'isolation souhaitez-vous utiliser ?</h2>
+            <div class="cards-container">
+                <label class="card">
+                    <input type="radio" name="methode" value="combles-perdus" required>
+                    <div class="card-content">
+                        <div class="icon">🏚️</div>
+                        <h3>Isolation des combles perdus</h3>
+                        <p>Non aménagés</p>
+                    </div>
+                </label>
+                <label class="card">
+                    <input type="radio" name="methode" value="combles-amenages">
+                    <div class="card-content">
+                        <div class="icon">🏡</div>
+                        <h3>Isolation des combles aménagés</h3>
+                        <p>Habitables</p>
+                    </div>
+                </label>
+            </div>
+        </div>
+
+        <div class="btn-container">
+            <button type="submit" class="btn-next">Suivant →</button>
+        </div>
+    </form>
+</div>
